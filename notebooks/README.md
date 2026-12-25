@@ -1,7 +1,7 @@
 # Google Colab
 
 ```python
-!git clone https://github.com/YOUR_USERNAME/musicops-agentic-curation-workbench.git
+!git clone https://github.com/DRIII33/musicops-agentic-curation-workbench.git
 %cd musicops-agentic-curation-workbench
 !pip install -r requirements.txt
 !pip install -e .
