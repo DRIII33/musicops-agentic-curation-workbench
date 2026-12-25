@@ -1,1 +1,0 @@
-Follow `docs/DASHBOARD_SPEC.md`. Load generated operational-safe CSVs into BigQuery, execute SQL, then connect Looker Studio to views. Validate each chart against direct SQL counts and show the synthetic-data disclaimer.
