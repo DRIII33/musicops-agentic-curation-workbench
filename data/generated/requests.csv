@@ -1,0 +1,241 @@
+request_id,request_type,playlist_id,candidate_track_id,requester_team,request_priority,request_created_at,request_reason,source_reference,ground_truth_eligible
+REQ00001,INVESTIGATE,PLY007,TRK00450,Editorial,P2,2026-03-13,investigate request for Indie Discovery 07.,SYNTH-00001,False
+REQ00002,RESEQUENCE,PLY019,TRK00132,Editorial,P2,2026-12-04,resequence request for Electronic Discovery 19.,SYNTH-00002,False
+REQ00003,REMOVE_TRACK,PLY012,TRK00348,Programming,P3,2026-10-03,remove track request for Country Discovery 12.,SYNTH-00003,True
+REQ00004,ADD_TRACK,PLY010,TRK00334,Editorial,P1,2026-03-20,add track request for Jazz Discovery 10.,SYNTH-00004,False
+REQ00005,INVESTIGATE,PLY011,TRK00582,Partner Ops,P2,2026-02-02,investigate request for R&B Discovery 11.,SYNTH-00005,False
+REQ00006,REMOVE_TRACK,PLY018,TRK00396,Artist Curation,P3,2026-08-20,remove track request for Rock Discovery 18.,SYNTH-00006,True
+REQ00007,ADD_TRACK,PLY021,TRK00312,Partner Ops,P1,2026-12-12,add track request for Electronic Discovery 21.,SYNTH-00007,False
+REQ00008,ADD_TRACK,PLY018,TRK00182,Programming,P1,2026-04-06,add track request for Rock Discovery 18.,SYNTH-00008,False
+REQ00009,INVESTIGATE,PLY007,TRK00072,Partner Ops,P2,2026-12-04,investigate request for Indie Discovery 07.,SYNTH-00009,True
+REQ00010,INVESTIGATE,PLY017,TRK00072,Editorial,P1,2026-06-17,investigate request for Latin Discovery 17.,SYNTH-00010,True
+REQ00011,REMOVE_TRACK,PLY014,TRK00401,Partner Ops,P3,2026-08-03,remove track request for Ambient Discovery 14.,SYNTH-00011,False
+REQ00012,INVESTIGATE,PLY016,TRK00071,Partner Ops,P1,2026-04-16,investigate request for Electronic Discovery 16.,SYNTH-00012,False
+REQ00013,INVESTIGATE,PLY010,TRK00443,Artist Curation,P3,2026-04-14,investigate request for Jazz Discovery 10.,SYNTH-00013,True
+REQ00014,RESEQUENCE,PLY017,TRK00470,Partner Ops,P1,2026-03-15,resequence request for Latin Discovery 17.,SYNTH-00014,False
+REQ00015,INVESTIGATE,PLY015,TRK00066,Partner Ops,P3,2026-06-18,investigate request for Jazz Discovery 15.,SYNTH-00015,False
+REQ00016,INVESTIGATE,PLY019,TRK00503,Editorial,P3,2026-02-16,investigate request for Electronic Discovery 19.,SYNTH-00016,True
+REQ00017,RESEQUENCE,PLY010,TRK00468,Artist Curation,P2,2026-11-10,resequence request for Jazz Discovery 10.,SYNTH-00017,False
+REQ00018,REMOVE_TRACK,PLY006,TRK00426,Programming,P2,2026-07-16,remove track request for R&B Discovery 06.,SYNTH-00018,True
+REQ00019,ADD_TRACK,PLY022,TRK00188,Programming,P3,2026-01-23,add track request for Latin Discovery 22.,SYNTH-00019,False
+REQ00020,RESEQUENCE,PLY008,TRK00162,Artist Curation,P3,2026-02-04,resequence request for Country Discovery 08.,SYNTH-00020,False
+REQ00021,INVESTIGATE,PLY023,TRK00223,Editorial,P2,2026-02-09,investigate request for R&B Discovery 23.,SYNTH-00021,True
+REQ00022,RESEQUENCE,PLY004,TRK00517,Programming,P2,2026-03-26,resequence request for Latin Discovery 04.,SYNTH-00022,False
+REQ00023,ADD_TRACK,PLY009,TRK00213,Programming,P1,2026-02-07,add track request for Hip-Hop Discovery 09.,SYNTH-00023,False
+REQ00024,INVESTIGATE,PLY021,TRK00473,Programming,P1,2026-07-23,investigate request for Electronic Discovery 21.,SYNTH-00024,True
+REQ00025,RESEQUENCE,PLY002,TRK00011,Editorial,P3,2026-03-11,resequence request for Electronic Discovery 02.,SYNTH-00025,False
+REQ00026,INVESTIGATE,PLY011,TRK00476,Editorial,P3,2026-12-03,investigate request for R&B Discovery 11.,SYNTH-00026,True
+REQ00027,REMOVE_TRACK,PLY008,TRK00449,Artist Curation,P1,2026-03-29,remove track request for Country Discovery 08.,SYNTH-00027,True
+REQ00028,REMOVE_TRACK,PLY001,TRK00103,Programming,P1,2026-02-09,remove track request for Pop Discovery 01.,SYNTH-00028,True
+REQ00029,RESEQUENCE,PLY022,TRK00012,Partner Ops,P2,2026-07-03,resequence request for Latin Discovery 22.,SYNTH-00029,False
+REQ00030,ADD_TRACK,PLY006,TRK00222,Partner Ops,P2,2026-01-25,add track request for R&B Discovery 06.,SYNTH-00030,False
+REQ00031,ADD_TRACK,PLY021,TRK00536,Programming,P3,2026-06-07,add track request for Electronic Discovery 21.,SYNTH-00031,False
+REQ00032,ADD_TRACK,PLY015,TRK00054,Editorial,P2,2026-04-14,add track request for Jazz Discovery 15.,SYNTH-00032,False
+REQ00033,REMOVE_TRACK,PLY008,TRK00384,Editorial,P2,2026-01-15,remove track request for Country Discovery 08.,SYNTH-00033,True
+REQ00034,REMOVE_TRACK,PLY001,TRK00346,Editorial,P1,2026-02-19,remove track request for Pop Discovery 01.,SYNTH-00034,True
+REQ00035,REMOVE_TRACK,PLY022,TRK00172,Editorial,P2,2026-06-15,remove track request for Latin Discovery 22.,SYNTH-00035,True
+REQ00036,REMOVE_TRACK,PLY018,TRK00195,Programming,P2,2026-03-03,remove track request for Rock Discovery 18.,SYNTH-00036,False
+REQ00037,ADD_TRACK,PLY008,TRK00219,Artist Curation,P2,2026-03-30,add track request for Country Discovery 08.,SYNTH-00037,False
+REQ00038,RESEQUENCE,PLY001,TRK00412,Editorial,P2,2026-04-19,resequence request for Pop Discovery 01.,SYNTH-00038,False
+REQ00039,ADD_TRACK,PLY015,TRK00226,Artist Curation,P3,2026-11-16,add track request for Jazz Discovery 15.,SYNTH-00039,False
+REQ00040,ADD_TRACK,PLY012,TRK00045,Programming,P2,2026-11-03,add track request for Country Discovery 12.,SYNTH-00040,False
+REQ00041,REMOVE_TRACK,PLY016,TRK00105,Editorial,P3,2026-06-16,remove track request for Electronic Discovery 16.,SYNTH-00041,True
+REQ00042,REMOVE_TRACK,PLY021,TRK00398,Artist Curation,P3,2026-09-04,remove track request for Electronic Discovery 21.,SYNTH-00042,True
+REQ00043,ADD_TRACK,PLY003,TRK00344,Programming,P2,2026-09-19,add track request for Country Discovery 03.,SYNTH-00043,False
+REQ00044,ADD_TRACK,PLY021,TRK00239,Partner Ops,P1,2026-11-12,add track request for Electronic Discovery 21.,SYNTH-00044,False
+REQ00045,REMOVE_TRACK,PLY004,TRK00317,Partner Ops,P3,2026-02-10,remove track request for Latin Discovery 04.,SYNTH-00045,True
+REQ00046,RESEQUENCE,PLY002,TRK00141,Programming,P2,2026-04-14,resequence request for Electronic Discovery 02.,SYNTH-00046,False
+REQ00047,REMOVE_TRACK,PLY005,TRK00385,Partner Ops,P3,2026-11-03,remove track request for Pop Discovery 05.,SYNTH-00047,True
+REQ00048,REMOVE_TRACK,PLY015,TRK00337,Editorial,P3,2026-08-01,remove track request for Jazz Discovery 15.,SYNTH-00048,True
+REQ00049,ADD_TRACK,PLY021,TRK00296,Partner Ops,P3,2026-06-19,add track request for Electronic Discovery 21.,SYNTH-00049,False
+REQ00050,REMOVE_TRACK,PLY011,TRK00249,Partner Ops,P3,2026-04-24,remove track request for R&B Discovery 11.,SYNTH-00050,True
+REQ00051,RESEQUENCE,PLY020,TRK00391,Partner Ops,P2,2026-11-19,resequence request for Hip-Hop Discovery 20.,SYNTH-00051,False
+REQ00052,INVESTIGATE,PLY001,TRK00067,Partner Ops,P1,2026-11-21,investigate request for Pop Discovery 01.,SYNTH-00052,True
+REQ00053,REMOVE_TRACK,PLY005,TRK00210,Partner Ops,P1,2026-09-17,remove track request for Pop Discovery 05.,SYNTH-00053,True
+REQ00054,INVESTIGATE,PLY003,TRK00437,Partner Ops,P1,2026-08-06,investigate request for Country Discovery 03.,SYNTH-00054,True
+REQ00055,RESEQUENCE,PLY006,TRK00255,Artist Curation,P3,2026-08-18,resequence request for R&B Discovery 06.,SYNTH-00055,False
+REQ00056,RESEQUENCE,PLY021,TRK00207,Programming,P1,2026-07-04,resequence request for Electronic Discovery 21.,SYNTH-00056,False
+REQ00057,REMOVE_TRACK,PLY013,TRK00387,Programming,P3,2026-11-09,remove track request for Electronic Discovery 13.,SYNTH-00057,True
+REQ00058,REMOVE_TRACK,PLY024,TRK00444,Programming,P1,2026-07-15,remove track request for Rock Discovery 24.,SYNTH-00058,False
+REQ00059,RESEQUENCE,PLY014,TRK00086,Partner Ops,P3,2026-03-31,resequence request for Ambient Discovery 14.,SYNTH-00059,False
+REQ00060,INVESTIGATE,PLY009,TRK00390,Artist Curation,P2,2026-10-15,investigate request for Hip-Hop Discovery 09.,SYNTH-00060,True
+REQ00061,ADD_TRACK,PLY020,TRK00493,Artist Curation,P1,2026-08-29,add track request for Hip-Hop Discovery 20.,SYNTH-00061,False
+REQ00062,REMOVE_TRACK,PLY007,TRK00159,Artist Curation,P2,2026-07-27,remove track request for Indie Discovery 07.,SYNTH-00062,True
+REQ00063,RESEQUENCE,PLY014,TRK00405,Programming,P2,2026-06-07,resequence request for Ambient Discovery 14.,SYNTH-00063,False
+REQ00064,INVESTIGATE,PLY021,TRK00073,Editorial,P2,2026-10-17,investigate request for Electronic Discovery 21.,SYNTH-00064,False
+REQ00065,INVESTIGATE,PLY006,TRK00199,Artist Curation,P3,2026-09-08,investigate request for R&B Discovery 06.,SYNTH-00065,False
+REQ00066,ADD_TRACK,PLY021,TRK00378,Programming,P3,2026-05-07,add track request for Electronic Discovery 21.,SYNTH-00066,False
+REQ00067,ADD_TRACK,PLY008,TRK00490,Artist Curation,P3,2026-12-13,add track request for Country Discovery 08.,SYNTH-00067,False
+REQ00068,RESEQUENCE,PLY001,TRK00152,Programming,P3,2026-03-17,resequence request for Pop Discovery 01.,SYNTH-00068,False
+REQ00069,REMOVE_TRACK,PLY009,TRK00254,Editorial,P3,2026-07-16,remove track request for Hip-Hop Discovery 09.,SYNTH-00069,True
+REQ00070,REMOVE_TRACK,PLY013,TRK00083,Partner Ops,P2,2026-05-10,remove track request for Electronic Discovery 13.,SYNTH-00070,False
+REQ00071,INVESTIGATE,PLY023,TRK00310,Programming,P3,2026-02-15,investigate request for R&B Discovery 23.,SYNTH-00071,False
+REQ00072,RESEQUENCE,PLY004,TRK00587,Partner Ops,P2,2026-04-18,resequence request for Latin Discovery 04.,SYNTH-00072,True
+REQ00073,RESEQUENCE,PLY024,TRK00408,Editorial,P1,2026-09-09,resequence request for Rock Discovery 24.,SYNTH-00073,False
+REQ00074,ADD_TRACK,PLY001,TRK00100,Programming,P3,2026-08-02,add track request for Pop Discovery 01.,SYNTH-00074,False
+REQ00075,INVESTIGATE,PLY021,TRK00296,Artist Curation,P1,2026-03-10,investigate request for Electronic Discovery 21.,SYNTH-00075,True
+REQ00076,REMOVE_TRACK,PLY007,TRK00499,Editorial,P2,2026-10-18,remove track request for Indie Discovery 07.,SYNTH-00076,True
+REQ00077,REMOVE_TRACK,PLY007,TRK00191,Partner Ops,P1,2026-05-13,remove track request for Indie Discovery 07.,SYNTH-00077,True
+REQ00078,ADD_TRACK,PLY014,TRK00452,Partner Ops,P1,2026-05-31,add track request for Ambient Discovery 14.,SYNTH-00078,False
+REQ00079,ADD_TRACK,PLY003,TRK00387,Artist Curation,P1,2026-06-25,add track request for Country Discovery 03.,SYNTH-00079,False
+REQ00080,REMOVE_TRACK,PLY001,TRK00600,Editorial,P1,2026-02-01,remove track request for Pop Discovery 01.,SYNTH-00080,True
+REQ00081,ADD_TRACK,PLY009,TRK00008,Editorial,P1,2026-09-25,add track request for Hip-Hop Discovery 09.,SYNTH-00081,False
+REQ00082,RESEQUENCE,PLY001,TRK00385,Programming,P2,2026-06-22,resequence request for Pop Discovery 01.,SYNTH-00082,False
+REQ00083,RESEQUENCE,PLY020,TRK00440,Artist Curation,P3,2026-06-25,resequence request for Hip-Hop Discovery 20.,SYNTH-00083,False
+REQ00084,RESEQUENCE,PLY011,TRK00246,Programming,P2,2026-11-09,resequence request for R&B Discovery 11.,SYNTH-00084,False
+REQ00085,RESEQUENCE,PLY002,TRK00365,Editorial,P1,2026-08-22,resequence request for Electronic Discovery 02.,SYNTH-00085,False
+REQ00086,REMOVE_TRACK,PLY023,TRK00412,Editorial,P3,2026-05-24,remove track request for R&B Discovery 23.,SYNTH-00086,True
+REQ00087,RESEQUENCE,PLY023,TRK00255,Programming,P3,2026-12-04,resequence request for R&B Discovery 23.,SYNTH-00087,False
+REQ00088,INVESTIGATE,PLY016,TRK00528,Editorial,P3,2026-06-14,investigate request for Electronic Discovery 16.,SYNTH-00088,False
+REQ00089,ADD_TRACK,PLY001,TRK00369,Artist Curation,P3,2026-08-16,add track request for Pop Discovery 01.,SYNTH-00089,False
+REQ00090,INVESTIGATE,PLY008,TRK00497,Editorial,P2,2026-08-08,investigate request for Country Discovery 08.,SYNTH-00090,False
+REQ00091,INVESTIGATE,PLY016,TRK00103,Partner Ops,P3,2026-03-15,investigate request for Electronic Discovery 16.,SYNTH-00091,True
+REQ00092,ADD_TRACK,PLY017,TRK00586,Partner Ops,P2,2026-02-14,add track request for Latin Discovery 17.,SYNTH-00092,False
+REQ00093,INVESTIGATE,PLY010,TRK00562,Programming,P1,2026-09-04,investigate request for Jazz Discovery 10.,SYNTH-00093,True
+REQ00094,REMOVE_TRACK,PLY022,TRK00554,Partner Ops,P3,2026-02-15,remove track request for Latin Discovery 22.,SYNTH-00094,True
+REQ00095,ADD_TRACK,PLY004,TRK00446,Partner Ops,P2,2026-07-16,add track request for Latin Discovery 04.,SYNTH-00095,False
+REQ00096,RESEQUENCE,PLY009,TRK00226,Programming,P3,2026-03-05,resequence request for Hip-Hop Discovery 09.,SYNTH-00096,False
+REQ00097,INVESTIGATE,PLY022,TRK00140,Artist Curation,P1,2026-10-22,investigate request for Latin Discovery 22.,SYNTH-00097,True
+REQ00098,RESEQUENCE,PLY020,TRK00067,Programming,P3,2026-11-25,resequence request for Hip-Hop Discovery 20.,SYNTH-00098,False
+REQ00099,REMOVE_TRACK,PLY018,TRK00448,Editorial,P2,2026-02-14,remove track request for Rock Discovery 18.,SYNTH-00099,True
+REQ00100,RESEQUENCE,PLY004,TRK00092,Partner Ops,P3,2026-03-01,resequence request for Latin Discovery 04.,SYNTH-00100,False
+REQ00101,REMOVE_TRACK,PLY019,TRK00377,Programming,P3,2026-01-01,remove track request for Electronic Discovery 19.,SYNTH-00101,False
+REQ00102,REMOVE_TRACK,PLY010,TRK00064,Programming,P2,2026-07-06,remove track request for Jazz Discovery 10.,SYNTH-00102,False
+REQ00103,REMOVE_TRACK,PLY022,TRK00130,Editorial,P3,2026-08-24,remove track request for Latin Discovery 22.,SYNTH-00103,True
+REQ00104,RESEQUENCE,PLY011,TRK00149,Partner Ops,P2,2026-12-15,resequence request for R&B Discovery 11.,SYNTH-00104,False
+REQ00105,RESEQUENCE,PLY015,TRK00151,Partner Ops,P3,2026-12-07,resequence request for Jazz Discovery 15.,SYNTH-00105,False
+REQ00106,RESEQUENCE,PLY023,TRK00036,Artist Curation,P3,2026-03-05,resequence request for R&B Discovery 23.,SYNTH-00106,False
+REQ00107,INVESTIGATE,PLY009,TRK00588,Partner Ops,P2,2026-05-30,investigate request for Hip-Hop Discovery 09.,SYNTH-00107,False
+REQ00108,ADD_TRACK,PLY023,TRK00386,Artist Curation,P1,2026-04-18,add track request for R&B Discovery 23.,SYNTH-00108,False
+REQ00109,ADD_TRACK,PLY024,TRK00231,Partner Ops,P2,2026-07-20,add track request for Rock Discovery 24.,SYNTH-00109,False
+REQ00110,ADD_TRACK,PLY010,TRK00164,Programming,P2,2026-08-05,add track request for Jazz Discovery 10.,SYNTH-00110,False
+REQ00111,RESEQUENCE,PLY022,TRK00485,Programming,P1,2026-09-28,resequence request for Latin Discovery 22.,SYNTH-00111,False
+REQ00112,RESEQUENCE,PLY024,TRK00290,Partner Ops,P3,2026-10-08,resequence request for Rock Discovery 24.,SYNTH-00112,False
+REQ00113,REMOVE_TRACK,PLY013,TRK00100,Editorial,P3,2026-06-05,remove track request for Electronic Discovery 13.,SYNTH-00113,True
+REQ00114,REMOVE_TRACK,PLY015,TRK00168,Programming,P2,2026-03-16,remove track request for Jazz Discovery 15.,SYNTH-00114,True
+REQ00115,REMOVE_TRACK,PLY007,TRK00224,Editorial,P2,2026-10-22,remove track request for Indie Discovery 07.,SYNTH-00115,True
+REQ00116,INVESTIGATE,PLY004,TRK00152,Programming,P3,2026-03-28,investigate request for Latin Discovery 04.,SYNTH-00116,False
+REQ00117,RESEQUENCE,PLY002,TRK00099,Programming,P1,2026-01-27,resequence request for Electronic Discovery 02.,SYNTH-00117,False
+REQ00118,RESEQUENCE,PLY004,TRK00528,Programming,P1,2026-11-18,resequence request for Latin Discovery 04.,SYNTH-00118,False
+REQ00119,REMOVE_TRACK,PLY024,TRK00414,Partner Ops,P2,2026-09-08,remove track request for Rock Discovery 24.,SYNTH-00119,True
+REQ00120,INVESTIGATE,PLY010,TRK00177,Editorial,P2,2026-11-29,investigate request for Jazz Discovery 10.,SYNTH-00120,False
+REQ00121,INVESTIGATE,PLY013,TRK00282,Editorial,P1,2026-02-12,investigate request for Electronic Discovery 13.,SYNTH-00121,True
+REQ00122,REMOVE_TRACK,PLY004,TRK00501,Programming,P2,2026-02-18,remove track request for Latin Discovery 04.,SYNTH-00122,True
+REQ00123,INVESTIGATE,PLY019,TRK00186,Programming,P2,2026-10-20,investigate request for Electronic Discovery 19.,SYNTH-00123,True
+REQ00124,RESEQUENCE,PLY005,TRK00102,Editorial,P3,2026-10-03,resequence request for Pop Discovery 05.,SYNTH-00124,False
+REQ00125,ADD_TRACK,PLY006,TRK00416,Programming,P3,2026-10-02,add track request for R&B Discovery 06.,SYNTH-00125,False
+REQ00126,ADD_TRACK,PLY017,TRK00501,Editorial,P1,2026-12-04,add track request for Latin Discovery 17.,SYNTH-00126,False
+REQ00127,REMOVE_TRACK,PLY004,TRK00186,Programming,P2,2026-03-04,remove track request for Latin Discovery 04.,SYNTH-00127,True
+REQ00128,REMOVE_TRACK,PLY002,TRK00132,Editorial,P3,2026-05-12,remove track request for Electronic Discovery 02.,SYNTH-00128,True
+REQ00129,ADD_TRACK,PLY002,TRK00087,Artist Curation,P2,2026-10-06,add track request for Electronic Discovery 02.,SYNTH-00129,False
+REQ00130,ADD_TRACK,PLY006,TRK00434,Editorial,P3,2026-05-31,add track request for R&B Discovery 06.,SYNTH-00130,False
+REQ00131,INVESTIGATE,PLY022,TRK00547,Programming,P3,2026-06-10,investigate request for Latin Discovery 22.,SYNTH-00131,True
+REQ00132,REMOVE_TRACK,PLY017,TRK00361,Editorial,P1,2026-01-19,remove track request for Latin Discovery 17.,SYNTH-00132,True
+REQ00133,RESEQUENCE,PLY007,TRK00146,Partner Ops,P1,2026-11-05,resequence request for Indie Discovery 07.,SYNTH-00133,False
+REQ00134,RESEQUENCE,PLY018,TRK00222,Artist Curation,P1,2026-11-15,resequence request for Rock Discovery 18.,SYNTH-00134,False
+REQ00135,RESEQUENCE,PLY014,TRK00077,Partner Ops,P2,2026-08-22,resequence request for Ambient Discovery 14.,SYNTH-00135,False
+REQ00136,INVESTIGATE,PLY003,TRK00261,Partner Ops,P3,2026-04-15,investigate request for Country Discovery 03.,SYNTH-00136,False
+REQ00137,REMOVE_TRACK,PLY003,TRK00276,Partner Ops,P2,2026-03-20,remove track request for Country Discovery 03.,SYNTH-00137,True
+REQ00138,INVESTIGATE,PLY011,TRK00445,Partner Ops,P1,2026-05-19,investigate request for R&B Discovery 11.,SYNTH-00138,True
+REQ00139,ADD_TRACK,PLY004,TRK00545,Programming,P1,2026-06-18,add track request for Latin Discovery 04.,SYNTH-00139,False
+REQ00140,RESEQUENCE,PLY021,TRK00092,Artist Curation,P2,2026-03-16,resequence request for Electronic Discovery 21.,SYNTH-00140,False
+REQ00141,ADD_TRACK,PLY008,TRK00281,Editorial,P2,2026-04-24,add track request for Country Discovery 08.,SYNTH-00141,False
+REQ00142,ADD_TRACK,PLY013,TRK00108,Partner Ops,P3,2026-06-06,add track request for Electronic Discovery 13.,SYNTH-00142,False
+REQ00143,ADD_TRACK,PLY019,TRK00502,Artist Curation,P3,2026-10-20,add track request for Electronic Discovery 19.,SYNTH-00143,False
+REQ00144,RESEQUENCE,PLY010,TRK00565,Editorial,P1,2026-06-12,resequence request for Jazz Discovery 10.,SYNTH-00144,False
+REQ00145,RESEQUENCE,PLY013,TRK00186,Programming,P2,2026-10-31,resequence request for Electronic Discovery 13.,SYNTH-00145,False
+REQ00146,ADD_TRACK,PLY005,TRK00266,Partner Ops,P3,2026-03-06,add track request for Pop Discovery 05.,SYNTH-00146,False
+REQ00147,RESEQUENCE,PLY005,TRK00388,Editorial,P3,2026-11-24,resequence request for Pop Discovery 05.,SYNTH-00147,False
+REQ00148,INVESTIGATE,PLY012,TRK00256,Partner Ops,P2,2026-07-01,investigate request for Country Discovery 12.,SYNTH-00148,False
+REQ00149,RESEQUENCE,PLY015,TRK00515,Artist Curation,P2,2026-09-24,resequence request for Jazz Discovery 15.,SYNTH-00149,False
+REQ00150,RESEQUENCE,PLY023,TRK00235,Editorial,P2,2026-07-28,resequence request for R&B Discovery 23.,SYNTH-00150,False
+REQ00151,ADD_TRACK,PLY011,TRK00093,Editorial,P3,2026-05-03,add track request for R&B Discovery 11.,SYNTH-00151,False
+REQ00152,ADD_TRACK,PLY003,TRK00170,Editorial,P3,2026-05-27,add track request for Country Discovery 03.,SYNTH-00152,False
+REQ00153,ADD_TRACK,PLY018,TRK00505,Programming,P3,2026-09-18,add track request for Rock Discovery 18.,SYNTH-00153,False
+REQ00154,INVESTIGATE,PLY024,TRK00140,Editorial,P2,2026-01-08,investigate request for Rock Discovery 24.,SYNTH-00154,True
+REQ00155,ADD_TRACK,PLY020,TRK00195,Programming,P3,2026-10-01,add track request for Hip-Hop Discovery 20.,SYNTH-00155,False
+REQ00156,REMOVE_TRACK,PLY024,TRK00354,Editorial,P3,2026-08-18,remove track request for Rock Discovery 24.,SYNTH-00156,False
+REQ00157,REMOVE_TRACK,PLY006,TRK00537,Artist Curation,P1,2026-09-21,remove track request for R&B Discovery 06.,SYNTH-00157,True
+REQ00158,INVESTIGATE,PLY012,TRK00053,Partner Ops,P2,2026-02-27,investigate request for Country Discovery 12.,SYNTH-00158,True
+REQ00159,ADD_TRACK,PLY011,TRK00256,Artist Curation,P2,2026-09-05,add track request for R&B Discovery 11.,SYNTH-00159,False
+REQ00160,REMOVE_TRACK,PLY010,TRK00272,Programming,P1,2026-06-06,remove track request for Jazz Discovery 10.,SYNTH-00160,True
+REQ00161,ADD_TRACK,PLY021,TRK00528,Programming,P3,2026-09-07,add track request for Electronic Discovery 21.,SYNTH-00161,False
+REQ00162,ADD_TRACK,PLY002,TRK00365,Programming,P2,2026-06-02,add track request for Electronic Discovery 02.,SYNTH-00162,False
+REQ00163,ADD_TRACK,PLY012,TRK00110,Artist Curation,P3,2026-04-06,add track request for Country Discovery 12.,SYNTH-00163,False
+REQ00164,ADD_TRACK,PLY013,TRK00364,Editorial,P2,2026-09-09,add track request for Electronic Discovery 13.,SYNTH-00164,False
+REQ00165,REMOVE_TRACK,PLY007,TRK00087,Programming,P1,2026-03-21,remove track request for Indie Discovery 07.,SYNTH-00165,True
+REQ00166,REMOVE_TRACK,PLY022,TRK00257,Artist Curation,P2,2026-07-06,remove track request for Latin Discovery 22.,SYNTH-00166,True
+REQ00167,RESEQUENCE,PLY014,TRK00187,Editorial,P2,2026-12-03,resequence request for Ambient Discovery 14.,SYNTH-00167,False
+REQ00168,REMOVE_TRACK,PLY015,TRK00166,Programming,P1,2026-07-03,remove track request for Jazz Discovery 15.,SYNTH-00168,True
+REQ00169,ADD_TRACK,PLY023,TRK00204,Partner Ops,P2,2026-01-21,add track request for R&B Discovery 23.,SYNTH-00169,False
+REQ00170,INVESTIGATE,PLY005,TRK00405,Editorial,P1,2026-12-08,investigate request for Pop Discovery 05.,SYNTH-00170,False
+REQ00171,RESEQUENCE,PLY007,TRK00491,Programming,P3,2026-09-11,resequence request for Indie Discovery 07.,SYNTH-00171,False
+REQ00172,RESEQUENCE,PLY022,TRK00131,Programming,P3,2026-07-19,resequence request for Latin Discovery 22.,SYNTH-00172,True
+REQ00173,ADD_TRACK,PLY005,TRK00113,Editorial,P1,2026-03-21,add track request for Pop Discovery 05.,SYNTH-00173,False
+REQ00174,ADD_TRACK,PLY012,TRK00513,Partner Ops,P1,2026-12-14,add track request for Country Discovery 12.,SYNTH-00174,False
+REQ00175,ADD_TRACK,PLY011,TRK00440,Programming,P2,2026-05-29,add track request for R&B Discovery 11.,SYNTH-00175,False
+REQ00176,ADD_TRACK,PLY010,TRK00498,Programming,P1,2026-11-13,add track request for Jazz Discovery 10.,SYNTH-00176,False
+REQ00177,REMOVE_TRACK,PLY005,TRK00524,Editorial,P2,2026-05-07,remove track request for Pop Discovery 05.,SYNTH-00177,True
+REQ00178,REMOVE_TRACK,PLY022,TRK00440,Editorial,P3,2026-09-15,remove track request for Latin Discovery 22.,SYNTH-00178,True
+REQ00179,REMOVE_TRACK,PLY020,TRK00186,Partner Ops,P1,2026-03-03,remove track request for Hip-Hop Discovery 20.,SYNTH-00179,False
+REQ00180,ADD_TRACK,PLY005,TRK00411,Artist Curation,P1,2026-03-16,add track request for Pop Discovery 05.,SYNTH-00180,False
+REQ00181,REMOVE_TRACK,PLY014,TRK00019,Editorial,P2,2026-07-28,remove track request for Ambient Discovery 14.,SYNTH-00181,True
+REQ00182,REMOVE_TRACK,PLY017,TRK00314,Programming,P2,2026-02-01,remove track request for Latin Discovery 17.,SYNTH-00182,True
+REQ00183,ADD_TRACK,PLY017,TRK00438,Artist Curation,P1,2026-05-18,add track request for Latin Discovery 17.,SYNTH-00183,False
+REQ00184,RESEQUENCE,PLY012,TRK00288,Programming,P1,2026-06-13,resequence request for Country Discovery 12.,SYNTH-00184,False
+REQ00185,ADD_TRACK,PLY002,TRK00187,Editorial,P1,2026-12-05,add track request for Electronic Discovery 02.,SYNTH-00185,False
+REQ00186,REMOVE_TRACK,PLY024,TRK00330,Artist Curation,P3,2026-02-21,remove track request for Rock Discovery 24.,SYNTH-00186,True
+REQ00187,RESEQUENCE,PLY014,TRK00190,Programming,P2,2026-06-21,resequence request for Ambient Discovery 14.,SYNTH-00187,False
+REQ00188,ADD_TRACK,PLY010,TRK00115,Editorial,P3,2026-10-10,add track request for Jazz Discovery 10.,SYNTH-00188,False
+REQ00189,RESEQUENCE,PLY005,TRK00340,Artist Curation,P3,2026-10-29,resequence request for Pop Discovery 05.,SYNTH-00189,False
+REQ00190,REMOVE_TRACK,PLY017,TRK00381,Partner Ops,P3,2026-07-16,remove track request for Latin Discovery 17.,SYNTH-00190,True
+REQ00191,REMOVE_TRACK,PLY003,TRK00109,Editorial,P1,2026-10-28,remove track request for Country Discovery 03.,SYNTH-00191,True
+REQ00192,REMOVE_TRACK,PLY021,TRK00196,Editorial,P1,2026-10-07,remove track request for Electronic Discovery 21.,SYNTH-00192,True
+REQ00193,RESEQUENCE,PLY020,TRK00352,Programming,P1,2026-10-01,resequence request for Hip-Hop Discovery 20.,SYNTH-00193,False
+REQ00194,ADD_TRACK,PLY024,TRK00158,Partner Ops,P1,2026-08-03,add track request for Rock Discovery 24.,SYNTH-00194,False
+REQ00195,RESEQUENCE,PLY018,TRK00259,Artist Curation,P2,2026-11-19,resequence request for Rock Discovery 18.,SYNTH-00195,False
+REQ00196,INVESTIGATE,PLY023,TRK00121,Programming,P3,2026-09-15,investigate request for R&B Discovery 23.,SYNTH-00196,True
+REQ00197,RESEQUENCE,PLY001,TRK00171,Partner Ops,P2,2026-01-24,resequence request for Pop Discovery 01.,SYNTH-00197,False
+REQ00198,REMOVE_TRACK,PLY019,TRK00063,Programming,P2,2026-12-17,remove track request for Electronic Discovery 19.,SYNTH-00198,True
+REQ00199,ADD_TRACK,PLY018,TRK00526,Partner Ops,P2,2026-09-18,add track request for Rock Discovery 18.,SYNTH-00199,False
+REQ00200,INVESTIGATE,PLY013,TRK00576,Artist Curation,P1,2026-04-05,investigate request for Electronic Discovery 13.,SYNTH-00200,True
+REQ00201,REMOVE_TRACK,PLY001,TRK00164,Editorial,P3,2026-08-22,remove track request for Pop Discovery 01.,SYNTH-00201,True
+REQ00202,RESEQUENCE,PLY017,TRK00538,Artist Curation,P1,2026-06-01,resequence request for Latin Discovery 17.,SYNTH-00202,False
+REQ00203,ADD_TRACK,PLY023,TRK00275,Partner Ops,P1,2026-01-24,add track request for R&B Discovery 23.,SYNTH-00203,False
+REQ00204,RESEQUENCE,PLY018,TRK00244,Partner Ops,P2,2026-03-10,resequence request for Rock Discovery 18.,SYNTH-00204,False
+REQ00205,REMOVE_TRACK,PLY009,TRK00053,Partner Ops,P3,2026-03-01,remove track request for Hip-Hop Discovery 09.,SYNTH-00205,False
+REQ00206,RESEQUENCE,PLY001,TRK00356,Artist Curation,P1,2026-10-09,resequence request for Pop Discovery 01.,SYNTH-00206,False
+REQ00207,INVESTIGATE,PLY009,TRK00137,Artist Curation,P2,2026-01-30,investigate request for Hip-Hop Discovery 09.,SYNTH-00207,False
+REQ00208,RESEQUENCE,PLY021,TRK00011,Partner Ops,P3,2026-05-24,resequence request for Electronic Discovery 21.,SYNTH-00208,False
+REQ00209,ADD_TRACK,PLY006,TRK00263,Editorial,P3,2026-07-15,add track request for R&B Discovery 06.,SYNTH-00209,False
+REQ00210,REMOVE_TRACK,PLY021,TRK00264,Partner Ops,P2,2026-05-18,remove track request for Electronic Discovery 21.,SYNTH-00210,False
+REQ00211,INVESTIGATE,PLY007,TRK00596,Partner Ops,P3,2026-08-11,investigate request for Indie Discovery 07.,SYNTH-00211,True
+REQ00212,INVESTIGATE,PLY012,TRK00152,Partner Ops,P2,2026-04-05,investigate request for Country Discovery 12.,SYNTH-00212,True
+REQ00213,INVESTIGATE,PLY006,TRK00194,Partner Ops,P3,2026-05-25,investigate request for R&B Discovery 06.,SYNTH-00213,False
+REQ00214,REMOVE_TRACK,PLY001,TRK00318,Programming,P3,2026-11-08,remove track request for Pop Discovery 01.,SYNTH-00214,False
+REQ00215,REMOVE_TRACK,PLY007,TRK00072,Partner Ops,P2,2026-11-27,remove track request for Indie Discovery 07.,SYNTH-00215,True
+REQ00216,REMOVE_TRACK,PLY013,TRK00103,Editorial,P3,2026-02-21,remove track request for Electronic Discovery 13.,SYNTH-00216,True
+REQ00217,ADD_TRACK,PLY013,TRK00394,Editorial,P1,2026-11-26,add track request for Electronic Discovery 13.,SYNTH-00217,False
+REQ00218,REMOVE_TRACK,PLY002,TRK00136,Artist Curation,P1,2026-11-18,remove track request for Electronic Discovery 02.,SYNTH-00218,True
+REQ00219,ADD_TRACK,PLY020,TRK00014,Editorial,P3,2026-06-23,add track request for Hip-Hop Discovery 20.,SYNTH-00219,False
+REQ00220,REMOVE_TRACK,PLY023,TRK00088,Programming,P1,2026-06-07,remove track request for R&B Discovery 23.,SYNTH-00220,True
+REQ00221,REMOVE_TRACK,PLY011,TRK00491,Artist Curation,P3,2026-10-06,remove track request for R&B Discovery 11.,SYNTH-00221,True
+REQ00222,ADD_TRACK,PLY004,TRK00022,Editorial,P3,2026-06-01,add track request for Latin Discovery 04.,SYNTH-00222,False
+REQ00223,INVESTIGATE,PLY004,TRK00524,Partner Ops,P1,2026-04-27,investigate request for Latin Discovery 04.,SYNTH-00223,True
+REQ00224,REMOVE_TRACK,PLY014,TRK00395,Artist Curation,P1,2026-12-17,remove track request for Ambient Discovery 14.,SYNTH-00224,True
+REQ00225,INVESTIGATE,PLY013,TRK00116,Editorial,P1,2026-02-22,investigate request for Electronic Discovery 13.,SYNTH-00225,True
+REQ00226,ADD_TRACK,PLY010,TRK00366,Artist Curation,P1,2026-07-04,add track request for Jazz Discovery 10.,SYNTH-00226,False
+REQ00227,REMOVE_TRACK,PLY003,TRK00045,Artist Curation,P3,2026-04-03,remove track request for Country Discovery 03.,SYNTH-00227,True
+REQ00228,REMOVE_TRACK,PLY022,TRK00436,Artist Curation,P3,2026-05-27,remove track request for Latin Discovery 22.,SYNTH-00228,False
+REQ00229,RESEQUENCE,PLY012,TRK00107,Programming,P3,2026-07-08,resequence request for Country Discovery 12.,SYNTH-00229,False
+REQ00230,ADD_TRACK,PLY009,TRK00079,Partner Ops,P3,2026-03-17,add track request for Hip-Hop Discovery 09.,SYNTH-00230,False
+REQ00231,INVESTIGATE,PLY011,TRK00152,Programming,P1,2026-02-27,investigate request for R&B Discovery 11.,SYNTH-00231,True
+REQ00232,RESEQUENCE,PLY019,TRK00438,Artist Curation,P1,2026-04-04,resequence request for Electronic Discovery 19.,SYNTH-00232,True
+REQ00233,RESEQUENCE,PLY013,TRK00362,Programming,P2,2026-09-04,resequence request for Electronic Discovery 13.,SYNTH-00233,False
+REQ00234,RESEQUENCE,PLY023,TRK00424,Partner Ops,P3,2026-05-06,resequence request for R&B Discovery 23.,SYNTH-00234,False
+REQ00235,INVESTIGATE,PLY013,TRK00429,Programming,P3,2026-10-02,investigate request for Electronic Discovery 13.,SYNTH-00235,False
+REQ00236,ADD_TRACK,PLY008,TRK00394,Programming,P3,2026-10-23,add track request for Country Discovery 08.,SYNTH-00236,False
+REQ00237,ADD_TRACK,PLY023,TRK00225,Partner Ops,P2,2026-01-02,add track request for R&B Discovery 23.,SYNTH-00237,False
+REQ00238,RESEQUENCE,PLY007,TRK00018,Programming,P1,2026-02-26,resequence request for Indie Discovery 07.,SYNTH-00238,False
+REQ00239,RESEQUENCE,PLY002,TRK00358,Partner Ops,P2,2026-08-24,resequence request for Electronic Discovery 02.,SYNTH-00239,False
+REQ00240,INVESTIGATE,PLY005,TRK00565,Partner Ops,P1,2026-03-12,investigate request for Pop Discovery 05.,SYNTH-00240,True

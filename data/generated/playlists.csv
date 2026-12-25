@@ -1,0 +1,25 @@
+playlist_id,playlist_name,editorial_brief,target_genre,target_moods,target_region,explicit_policy,max_new_artist_share,business_priority,playlist_owner
+PLY001,Pop Discovery 01,Discover compelling pop tracks with a hopeful mood.,pop,dark|reflective,AU,ALLOW,0.35,P2,Editorial Team 2
+PLY002,Electronic Discovery 02,Discover compelling electronic tracks with a calm mood.,electronic,reflective|energetic,GB,ALLOW,0.35,P3,Editorial Team 5
+PLY003,Country Discovery 03,Discover compelling country tracks with a dark mood.,country,upbeat|hopeful,CA,ALLOW,0.35,P1,Editorial Team 2
+PLY004,Latin Discovery 04,Discover compelling latin tracks with a calm mood.,latin,dark|energetic,GB,CLEAN_ONLY,0.35,P3,Editorial Team 2
+PLY005,Pop Discovery 05,Discover compelling pop tracks with a hopeful mood.,pop,romantic|hopeful,CA,CLEAN_ONLY,0.35,P1,Editorial Team 3
+PLY006,R&B Discovery 06,Discover compelling r&b tracks with a upbeat mood.,r&b,dark|energetic,CA,CLEAN_ONLY,0.35,P1,Editorial Team 6
+PLY007,Indie Discovery 07,Discover compelling indie tracks with a hopeful mood.,indie,calm|dark,DE,ALLOW,0.35,P1,Editorial Team 5
+PLY008,Country Discovery 08,Discover compelling country tracks with a hopeful mood.,country,dark|romantic,GB,CLEAN_ONLY,0.35,P3,Editorial Team 4
+PLY009,Hip-Hop Discovery 09,Discover compelling hip-hop tracks with a energetic mood.,hip-hop,dark|energetic,DE,CLEAN_ONLY,0.35,P3,Editorial Team 4
+PLY010,Jazz Discovery 10,Discover compelling jazz tracks with a energetic mood.,jazz,romantic|calm,MX,ALLOW,0.35,P1,Editorial Team 2
+PLY011,R&B Discovery 11,Discover compelling r&b tracks with a calm mood.,r&b,hopeful|reflective,AU,ALLOW,0.35,P2,Editorial Team 4
+PLY012,Country Discovery 12,Discover compelling country tracks with a romantic mood.,country,reflective|energetic,GB,ALLOW,0.35,P1,Editorial Team 1
+PLY013,Electronic Discovery 13,Discover compelling electronic tracks with a calm mood.,electronic,romantic|energetic,CA,ALLOW,0.35,P2,Editorial Team 5
+PLY014,Ambient Discovery 14,Discover compelling ambient tracks with a energetic mood.,ambient,calm|hopeful,AU,CLEAN_ONLY,0.35,P2,Editorial Team 3
+PLY015,Jazz Discovery 15,Discover compelling jazz tracks with a energetic mood.,jazz,energetic|calm,US,ALLOW,0.35,P2,Editorial Team 2
+PLY016,Electronic Discovery 16,Discover compelling electronic tracks with a dark mood.,electronic,upbeat|energetic,US,CLEAN_ONLY,0.35,P3,Editorial Team 5
+PLY017,Latin Discovery 17,Discover compelling latin tracks with a dark mood.,latin,upbeat|energetic,CA,ALLOW,0.35,P1,Editorial Team 1
+PLY018,Rock Discovery 18,Discover compelling rock tracks with a upbeat mood.,rock,romantic|reflective,GB,ALLOW,0.35,P3,Editorial Team 3
+PLY019,Electronic Discovery 19,Discover compelling electronic tracks with a energetic mood.,electronic,dark|hopeful,GB,ALLOW,0.35,P3,Editorial Team 5
+PLY020,Hip-Hop Discovery 20,Discover compelling hip-hop tracks with a hopeful mood.,hip-hop,hopeful|dark,MX,CLEAN_ONLY,0.35,P1,Editorial Team 3
+PLY021,Electronic Discovery 21,Discover compelling electronic tracks with a hopeful mood.,electronic,energetic|calm,AU,ALLOW,0.35,P2,Editorial Team 6
+PLY022,Latin Discovery 22,Discover compelling latin tracks with a hopeful mood.,latin,reflective|calm,CA,ALLOW,0.35,P3,Editorial Team 6
+PLY023,R&B Discovery 23,Discover compelling r&b tracks with a calm mood.,r&b,reflective|romantic,DE,CLEAN_ONLY,0.35,P3,Editorial Team 4
+PLY024,Rock Discovery 24,Discover compelling rock tracks with a hopeful mood.,rock,upbeat|energetic,CA,CLEAN_ONLY,0.35,P3,Editorial Team 4
